@@ -1,0 +1,8 @@
+# examples (wskramer4): Work in progress — mostly for my own workflow.
+services:
+  db:
+    image: postgres:16-alpine
+    ports:
+      - '5432:5432'
+    environment:
+      POSTGRES_PASSWORD: dev
