@@ -1,0 +1,8 @@
+# examples (wskramer4) local ignores
+.env.local
+*.log
+dist/
+*.swp
+.cache/
+.env
+data/
